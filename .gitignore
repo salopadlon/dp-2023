@@ -1,0 +1,11 @@
+# Point cloud data — too large for git, mounted into the container at runtime.
+data/
+
+# CMake build output
+build/
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp

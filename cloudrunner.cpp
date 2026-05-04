@@ -336,7 +336,7 @@ void CloudRunner::drawPointCloud(Ui::CloudRunner* ui, pcl::visualization::PCLVis
   ui->qvtkWidget->update ();
 }
 
-void CloudRunner::removeGround(std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>> cloud, std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>> cloud_filtered)
+void CloudRunner::removeGround(pcl::PointCloud<pcl::PointXYZ>::Ptr cloud, pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_filtered)
 {
   pcl::PassThrough<pcl::PointXYZ> pass;
   pass.setInputCloud (cloud);
@@ -346,7 +346,7 @@ void CloudRunner::removeGround(std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>> c
   pass.filter (*cloud_filtered);
 }
 
-void CloudRunner::removeOutliers(std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>> cloud, std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>> cloud_filtered)
+void CloudRunner::removeOutliers(pcl::PointCloud<pcl::PointXYZ>::Ptr cloud, pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_filtered)
 {
   pcl::StatisticalOutlierRemoval<pcl::PointXYZ> sor;
   sor.setInputCloud (cloud);

@@ -1,0 +1,9 @@
+.git
+build/
+data/
+docs/
+*.md
+.dockerignore
+Dockerfile
+docker-compose.yml
+run.sh

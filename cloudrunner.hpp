@@ -39,8 +39,8 @@ public:
   void drawPointCloud(Ui::CloudRunner*, pcl::visualization::PCLVisualizer::Ptr, pcl::PointCloud<pcl::PointXYZRGB>::Ptr, char const*);
   void drawPointCloud(Ui::CloudRunner*, pcl::visualization::PCLVisualizer::Ptr, pcl::PointCloud<pcl::PointXYZ>::Ptr, char const*);
 
-  void removeGround(std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>>, std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>>);
-  void removeOutliers(std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>>, std::shared_ptr<pcl::PointCloud<pcl::PointXYZ>>);
+  void removeGround(pcl::PointCloud<pcl::PointXYZ>::Ptr, pcl::PointCloud<pcl::PointXYZ>::Ptr);
+  void removeOutliers(pcl::PointCloud<pcl::PointXYZ>::Ptr, pcl::PointCloud<pcl::PointXYZ>::Ptr);
 
 protected:
   pcl::visualization::PCLVisualizer::Ptr viewer;
